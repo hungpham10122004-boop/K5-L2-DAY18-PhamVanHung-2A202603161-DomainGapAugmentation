@@ -1,0 +1,10 @@
+{
+  "note": "Giảm synthetic từ 200 xuống 100 để ảnh thật chiếm tỉ lệ lớn hơn: kiểm tra xem bớt synthetic có giảm lệch domain không.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

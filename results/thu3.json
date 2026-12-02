@@ -1,0 +1,80 @@
+{
+  "name": "thu3",
+  "seed": 0,
+  "config": {
+    "note": "Từ thu2 chỉ thêm lật ngang (fliplr 0.5): augmentation đơn giản, kỳ vọng tăng đa dạng hướng xe và người.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 903,
+  "labels": "40fc1bc67753",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 28,
+        "tp": 13,
+        "fp": 11,
+        "ap50": 39.1,
+        "recall": 46.4,
+        "precision": 54.2
+      },
+      "car": {
+        "support": 108,
+        "tp": 68,
+        "fp": 23,
+        "ap50": 68.7,
+        "recall": 63.0,
+        "precision": 74.7
+      },
+      "all": {
+        "support": 136,
+        "tp": 81,
+        "fp": 34,
+        "ap50": 53.9,
+        "recall": 59.6,
+        "precision": 70.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 100.0
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu3 thêm bản sao FDA cho ảnh synthetic (mượn màu ảnh train thật): kỳ vọng thu hẹp khác biệt màu sắc giữa mô phỏng và thật.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5},
+  "offline": {"copies": 1, "style": "fda", "apply_to": "synth"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

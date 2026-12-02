@@ -1,0 +1,10 @@
+{
+  "note": "Thêm 200 ảnh mô phỏng vào 30 ảnh thật: kỳ vọng nhiều vật thể hơn giúp AP50 trên ảnh thật tăng so với real_only.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
